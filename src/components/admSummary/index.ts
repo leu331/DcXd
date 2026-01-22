@@ -1,0 +1,1 @@
+export {AdmSummary} from "./page"
